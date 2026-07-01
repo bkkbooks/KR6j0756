@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0756/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 修習瑜伽集要施食壇儀
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X59/X59n1083.xml
+    old_id: X59n1083
+hash: sha256:9bc02ae4c7fef1c3568e1beb7d4bb746feb34e6215d39d6b5ed1b24f9b36958b
