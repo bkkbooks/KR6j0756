@@ -22,11 +22,12 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0756_000.yaml, hash: 'sha256:9bc02ae4c7fef1c3568e1beb7d4bb746feb34e6215d39d6b5ed1b24f9b36958b'}
-  - {seq: 1, filename: KR6j0756_001.yaml, hash: 'sha256:dc7ff80f5d046a35cb964700e2dfb392e0454178a0eb4a78bb411b3a03d415c4'}
-  - {seq: 2, filename: KR6j0756_002.yaml, hash: 'sha256:98bfb40f6d67876e6f075eebbd9dfe3eb3e928f2548a7746504c7664f1e1d60e'}
+  - {seq: 1, filename: KR6j0756_001.yaml, hash: 'sha256:0e02c83161af2e7fbe79839dadf60f1fee44ecdc16ca74d052b09ffd7251a381'}
+  - {seq: 2, filename: KR6j0756_002.yaml, hash: 'sha256:888aeda5199c92935f1f73f33db40a663675b04c1429506b9dee97f2f16a3ea7'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0756_001.markers.yaml, hash: 'sha256:e670d0e0b7b7032304e6471aa5638816e4efdb99273ed283fee12496d65d0a0c'}
-  - {seq: 2, role: markers, filename: assets/KR6j0756_002.markers.yaml, hash: 'sha256:7d97d7548b9daf96eebc8658df9705cb423eb203c8e35ae6b04c2669aee6ffce'}
+  - {seq: 0, role: markers, filename: assets/KR6j0756_000.markers.yaml, hash: 'sha256:83e4ba02e0edf9bb1a950160870f680fe4dfca8d65a88237c5a9c93e5c1de7ad'}
+  - {seq: 1, role: markers, filename: assets/KR6j0756_001.markers.yaml, hash: 'sha256:093c36e9930269bf10ec3da938e6a3464088fcbc0d23bcd954a5d35c05cb648e'}
+  - {seq: 2, role: markers, filename: assets/KR6j0756_002.markers.yaml, hash: 'sha256:9670a22b8fc6e6fb9756275fa4fb9c4e927f175adc6a41567c84910bf43d2157'}
 table_of_contents:
 - ref:
     seq: 1
@@ -768,7 +769,4 @@ table_of_contents:
   label: No. 1083-B 重刊瑜伽焰口跋
   type: mulu
   level: 1
-hash: sha256:c941d6cb3ba074c63a0b75cea4654f44d9268b70a033e3e7061e39fb331abd1e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:0d6b304247b1971c81f1f2cdad8bd20f0e5d3c83af4213d6907fe0c11a5b962b
